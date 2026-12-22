@@ -8,7 +8,7 @@ Building backend systems, AI-powered applications, and full-stack products.
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Personal%20Website-FF5511?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117)](https://harshsharma.runs-on.dev/)
+[![Portfolio](https://img.shields.io/badge/Personal%20Website-FF5511?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117)](https://harshsharma.cv/)
 [![Systemlabs](https://img.shields.io/badge/Systemlabs-Freelance-FF7A00?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0d1117)](https://systemlabs.runs-on.dev/)
 
 <br><br>
